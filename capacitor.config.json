@@ -1,0 +1,9 @@
+{
+  "appId": "com.deckjet.player",
+  "appName": "DECKJET",
+  "webDir": "www",
+  "backgroundColor": "#1a0f08",
+  "android": {
+    "allowMixedContent": false
+  }
+}
